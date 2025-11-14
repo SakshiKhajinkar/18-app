@@ -30,7 +30,7 @@ const PostData = () => {
 
   return (
     <div>
-      <h1 className="text-center text-5xl my-8">Post Data</h1>
+      <h1 className="text-center text-6xl my-7">Post Data</h1>
       {data.map((post) => (
         <div key={post.id} className="mb-5 px-10">
           <h3 className="text-2xl mb-3">Title: {post.title}</h3>
